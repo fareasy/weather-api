@@ -177,4 +177,4 @@ The tests cover:
 - [Visual Crossing Weather API](https://www.visualcrossing.com/weather-api/)
 - [FastAPI](https://fastapi.tiangolo.com/)
 - [Redis](https://redis.io/)
-- [roadmap.sh](https://roadmap.sh/projects/weather-api-wrapper-service)
+- roadmap.sh (https://roadmap.sh/projects/weather-api-wrapper-service)
